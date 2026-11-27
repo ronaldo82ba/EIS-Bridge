@@ -70,25 +70,22 @@ Full API reference: [vendor-api.md](vendor-api.md) · Quick start: [pos-develope
 
 ## Partner economics (Vendor Edition)
 
-Pricing is structured for POS vendor channel economics — a core platform license plus per-merchant activation fees as you roll out across your install base.
+Vendor Edition, merchant paths, CodeBooks, and GlobalShoppe Celsura are private quotes. Message us for a quote.
 
-| Component | Price (PHP) | Notes |
-|-----------|-------------|-------|
-| **Vendor core license** | **₱350,000** | One-time; covers Vendor Edition platform, API access, and onboarding |
-| **Per-merchant activation** | **₱35,000** | Charged when a merchant goes live with EIS CERT, PTT, and production transmission |
-| **EIS Bridge Lite (prepaid)** | **₱17,000** setup + **₱1**/upload | Prepaid wallet; not the same SKU as CodeBooks Lite bundle |
-| **Postpaid Standard** | **₱1,500**/mo | ≤800 e-invoices/day (Asia/Manila); after store activation |
-| **Postpaid High volume** | **₱2,500**/mo | Up to 3,000 e-invoices/day (Asia/Manila); after store activation |
-| **CodeBooks Lite + EIS Bridge Bundle** | **₱35,000** regular · **₱15,000** promo | Connectable CAS from WebShoppe. SI/OR + lite books + EIS Bridge. First 100 takers at promo |
-| **CodeBooks + EIS Bridge Bundle** | **₱65,000** | Connectable CAS from WebShoppe. Invoice-first path for businesses without POS/CAS yet |
-| **CodeBooks alone** | **₱35,000** | WebShoppe CAS without EIS Bridge transmission |
-| **GlobalShoppe Celsura + EIS Bridge Bundle Enterprise** | **₱150,000** regular · **₱75,000** promo | Connectable CAS from GlobalShoppe (system owner). Launch 15 September 2026; first 100 takers at promo |
-| **Monthly hosting** (optional) | Per agreement | Managed infrastructure for vendors who prefer not to self-host |
+| Component | Quote | Notes |
+|-----------|-------|-------|
+| **Vendor core license** | Message us for a quote | Vendor Edition platform, API access, and onboarding |
+| **Per-merchant activation** | Message us for a quote | When a merchant goes live with EIS CERT, PTT, and production transmission |
+| **EIS Bridge Lite (prepaid)** | Message us for a quote | Prepaid wallet; not the same SKU as CodeBooks Lite bundle |
+| **Postpaid Standard** | Message us for a quote | ≤800 e-invoices/day (Asia/Manila); after store activation |
+| **Postpaid High volume** | Message us for a quote | Up to 3,000 e-invoices/day (Asia/Manila); after store activation |
+| **CodeBooks Lite + EIS Bridge Bundle** | Message us for a quote | Connectable CAS from WebShoppe. SI/OR + lite books + EIS Bridge |
+| **CodeBooks + EIS Bridge Bundle** | Message us for a quote | Connectable CAS from WebShoppe. Invoice-first path for businesses without POS/CAS yet |
+| **CodeBooks alone** | Message us for a quote | WebShoppe CAS without EIS Bridge transmission |
+| **GlobalShoppe Celsura + EIS Bridge Bundle Enterprise** | Message us for a quote | Connectable CAS from GlobalShoppe (system owner) |
+| **Monthly hosting** (optional) | Message us for a quote | Managed infrastructure for vendors who prefer not to self-host |
 
-Contact [support@eisbridge.ph](mailto:support@eisbridge.ph) for a Vendor Edition, merchant, or CodeBooks quote.
-Sales catalog lock: [commercial-pricing.md](commercial-pricing.md).
-
-Internal billing module reference (platform operators): [billing-licensing.md](billing-licensing.md).
+Message us for a quote: [support@eisbridge.ph](mailto:support@eisbridge.ph).
 
 ---
 
